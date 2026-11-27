@@ -32,12 +32,15 @@ window.SITE = {
       "img_4034_snapseedcopy",
       "img_4091",
       "a4bd2132-5317-4d00-ac58-c9eb8e37732f",
+      "img_4567",
+      "img_2132",
       "ann-02",
       "ann-06",
       "ann-10"
     ],
     "Portraits": [
       "img_1970",
+      "img_2121",
       "ann-07",
       "ann-03",
       "ann-11"
@@ -119,7 +122,7 @@ window.ARTWORKS = [
   {"id": "ann-10", "title": "Evening Light", "date": "2025", "category": "Characters", "image": "assets/img/artwork/ann-10.svg", "text": "Add a short note about “Evening Light” here.", "video": null, "w": 1120, "h": 740},
   {"id": "ann-11", "title": "Study of Hands", "date": "2023", "category": "Portraits", "image": "assets/img/artwork/ann-11.svg", "text": "Add a short note about “Study of Hands” here.", "video": null, "w": 820, "h": 1080},
   {"id": "ann-12", "title": "Botanical", "date": "2025", "category": "Nature & places", "image": "assets/img/artwork/ann-12.svg", "text": "Add a short note about “Botanical” here.", "video": null, "w": 820, "h": 1080},
-  {"id": "img_2121", "title": "IMG_2121", "date": "2026", "category": "", "image": "assets/img/artwork/img_2121.jpeg", "text": "", "video": null, "w": 1668, "h": 2224},
+  {"id": "img_2121", "title": "feel the pluse", "date": "2026", "category": "", "image": "assets/img/artwork/img_2121.jpeg", "text": "", "video": null, "w": 1668, "h": 2224},
   {"id": "img_4567", "title": "IMG_4567", "date": "2026", "category": "", "image": "assets/img/artwork/img_4567.jpeg", "text": "", "video": null, "w": 1150, "h": 1440},
   {"id": "img_2132", "title": "IMG_2132", "date": "2026", "category": "", "image": "assets/img/artwork/img_2132.jpeg", "text": "", "video": null, "w": 1012, "h": 1006}
 ];
